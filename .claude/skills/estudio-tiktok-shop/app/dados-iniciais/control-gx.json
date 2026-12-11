@@ -1,0 +1,893 @@
+{
+ "produtos": [
+  {
+   "id": "control-gx",
+   "nome": "Shampoo Control GX (kit com 2)",
+   "kit": "2 unidades",
+   "promocao": "2 pelo preço de 1 (confirmar na página no dia de postar)",
+   "comoUsar": "Cabelo molhado, deixar agir de 1 a 2 minutos e enxaguar (embalagem). Não usar em cabelo descolorido ou tingido.",
+   "naoPode": "Não dizer que acaba com os brancos, que é 100% ou garantido. Antes e depois sempre com “Resultados podem variar”.",
+   "descricaoPadrao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "preco": ""
+  }
+ ],
+ "cortes": {
+  "39D517F6-513A-4F56-86E4-ECE8995BB694.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "B2C03B50-9B77-49D8-B23E-F559BDF49890.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "F1148753-557F-4A45-9003-D21C31278020.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "E24C38AE-883E-41DC-A509-7A56D92BCE5F.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "4AE5DD3C-515D-4C2D-89C7-99C9349CE8E9.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "9D2E108E-8644-4E67-A18B-B342F7DF31E8.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": "“Acabando com meus cabelos brancos” é exagero. Tomada parecida com o C07."
+  },
+  "A754E069-FFBC-461F-BC57-C7F327931958.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": "“Acabando com…” não aparece aqui, mas tem “esgota super rápido”: só se for verdade no dia."
+  },
+  "B2D09509-F196-4A73-896E-AFCE423E5805.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "B550AB8D-467C-4DE9-8F34-E8D8DF5A7664.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "9D6DA1AE-7594-4EBF-B59E-F80C682C5A61.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "FA355C27-0A10-4B52-8E59-9E89BE8337FE.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "B4290C50-3D28-45EB-8310-B2269E3D36E0.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "A25188DA-878D-4E50-B575-7D2ECBDADFF5.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "A00F3775-E8BA-464F-ACA0-D3ECEA55BBC4.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": "Tomada repetida do C15 (o C15 termina com “antes que acaba”)."
+  },
+  "D49AA9F6-2D4E-4B68-9028-83DD0874B1AE.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": "Tomada repetida do C14."
+  },
+  "48CFBD39-6EF5-45DB-AFD7-B9FC80628989.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "E7E4C027-82B5-4AF1-8B9E-CEFD651D679C.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "FBAA8ADD-BDBE-4F4C-B4C4-3C81038A636D.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "EBA40478-DE0F-4171-94B6-6BB11DDDB06B.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "385CA838-6FEF-4D97-B811-0B6F67E3A89C.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Fala o tempo da embalagem (1 a 2 minutos): bom pra mostrar o uso certo."
+  },
+  "49D6ECDF-D443-4EE8-828D-778EB7176B7D.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "EB6934BD-424D-4453-877A-936F0A019B1E.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "39236D1E-43DD-4A37-ACBC-5536041A580B.mp4": {
+   "funcao": "começo",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "D32F7491-DD9C-4C73-A95D-A2DD2D68C414.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "0C6CDCE5-8A55-4604-92AD-7E585D2AEFEA.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Aplica com cabelo seco: a embalagem manda cabelo molhado."
+  },
+  "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4": {
+   "funcao": "sem-fala",
+   "produto": "control-gx",
+   "nota": "Sem fala (aplicando o produto). Use só 3 s: trecho 3–6 s, com as duas mãos espalhando a espuma."
+  },
+  "BAD4A6D6-4CFF-4856-95E6-C8C09371DF48.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Fala 5 minutos; a embalagem diz 1 a 2 minutos. Tomada repetida do C29."
+  },
+  "E8CF23EE-6207-4E43-A65D-A88B858DC405.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Fala 5 minutos; a embalagem diz 1 a 2 minutos. Tomada repetida do C28."
+  },
+  "924746BC-C431-4DB6-A557-1C8F255979C6.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": "Fala 5 minutos; a embalagem diz 1 a 2. Tomada repetida do C32."
+  },
+  "F3F5DA48-EA99-4E17-A62C-A2428E7BEFFA.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": "Fala 5 minutos; a embalagem diz 1 a 2. Tomada repetida do C31. Começa com 0,4 s de silêncio."
+  },
+  "4224BBF0-5394-4281-BC9A-D19C07F5F618.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": "Luz mais escura e alaranjada que o “antes”: pode parecer resultado forçado pela luz. Prefira C35/C36."
+  },
+  "45C99954-915B-4D93-9B04-24DF8ADDBB96.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": "Luz mais escura e alaranjada que o “antes”: pode parecer resultado forçado pela luz. Prefira C35/C36."
+  },
+  "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "9038CB97-0002-4477-8B5D-F548E0231B03.mp4": {
+   "funcao": "resultado",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "74D27245-00C6-42F4-9DEA-AC825C713D5A.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "3BBF98A6-59FA-4989-9487-31D9213C3D7B.mp4": {
+   "funcao": "completo",
+   "produto": "control-gx",
+   "nota": "Confira o final: parece terminar no meio de uma palavra (“…carrinho laranja e com—”)."
+  },
+  "0F462B12-349A-4D0A-9EE4-F64A5D2D2DDC.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "“Melhorou 100%” é exagero: risco alto."
+  },
+  "F92DAA42-7C06-4654-9A12-042CC61D8BA1.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Benefício (dispensou o condicionador). Serve como começo."
+  },
+  "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4": {
+   "funcao": "fim",
+   "produto": "control-gx",
+   "nota": ""
+  },
+  "582718B8-FDDF-4218-83A3-9553A1926039.mp4": {
+   "funcao": "meio",
+   "produto": "control-gx",
+   "nota": "Benefício (nem condicionador). Serve como começo."
+  }
+ },
+ "videos": [
+  {
+   "numero": 1,
+   "titulo": "Me sentindo velho → 2 lavagens",
+   "partes": [
+    {
+     "nome": "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 2,
+   "titulo": "Cabelo totalmente branco → teste",
+   "partes": [
+    {
+     "nome": "FBAA8ADD-BDBE-4F4C-B4C4-3C81038A636D.mp4"
+    },
+    {
+     "nome": "D32F7491-DD9C-4C73-A95D-A2DD2D68C414.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "4AE5DD3C-515D-4C2D-89C7-99C9349CE8E9.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 3,
+   "titulo": "Parei de usar → voltou",
+   "partes": [
+    {
+     "nome": "EB6934BD-424D-4453-877A-936F0A019B1E.mp4"
+    },
+    {
+     "nome": "EBA40478-DE0F-4171-94B6-6BB11DDDB06B.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "F3F5DA48-EA99-4E17-A62C-A2428E7BEFFA.mp4"
+    },
+    {
+     "nome": "45C99954-915B-4D93-9B04-24DF8ADDBB96.mp4"
+    },
+    {
+     "nome": "39D517F6-513A-4F56-86E4-ECE8995BB694.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 4,
+   "titulo": "Uma lavagem já deu diferença",
+   "partes": [
+    {
+     "nome": "39236D1E-43DD-4A37-ACBC-5536041A580B.mp4"
+    },
+    {
+     "nome": "D32F7491-DD9C-4C73-A95D-A2DD2D68C414.mp4"
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "B2C03B50-9B77-49D8-B23E-F559BDF49890.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 5,
+   "titulo": "Melhorou na 1ª lavagem",
+   "partes": [
+    {
+     "nome": "49D6ECDF-D443-4EE8-828D-778EB7176B7D.mp4"
+    },
+    {
+     "nome": "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 6,
+   "titulo": "Deixei agir → resultado",
+   "partes": [
+    {
+     "nome": "E8CF23EE-6207-4E43-A65D-A88B858DC405.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 7,
+   "titulo": "Teste em casa",
+   "partes": [
+    {
+     "nome": "0C6CDCE5-8A55-4604-92AD-7E585D2AEFEA.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "39D517F6-513A-4F56-86E4-ECE8995BB694.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 8,
+   "titulo": "Branco → 2ª lavagem",
+   "partes": [
+    {
+     "nome": "FBAA8ADD-BDBE-4F4C-B4C4-3C81038A636D.mp4"
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "FA355C27-0A10-4B52-8E59-9E89BE8337FE.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 9,
+   "titulo": "Charmoso? → 2ª lavagem",
+   "partes": [
+    {
+     "nome": "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "39D517F6-513A-4F56-86E4-ECE8995BB694.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 10,
+   "titulo": "Parei de usar → 1ª lavagem",
+   "partes": [
+    {
+     "nome": "EB6934BD-424D-4453-877A-936F0A019B1E.mp4"
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 11,
+   "titulo": "Uma lavagem → 2ª",
+   "partes": [
+    {
+     "nome": "39236D1E-43DD-4A37-ACBC-5536041A580B.mp4"
+    },
+    {
+     "nome": "45C99954-915B-4D93-9B04-24DF8ADDBB96.mp4"
+    },
+    {
+     "nome": "B2C03B50-9B77-49D8-B23E-F559BDF49890.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 12,
+   "titulo": "Vamos tentar → 1ª lavagem",
+   "partes": [
+    {
+     "nome": "EBA40478-DE0F-4171-94B6-6BB11DDDB06B.mp4"
+    },
+    {
+     "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
+    },
+    {
+     "nome": "4AE5DD3C-515D-4C2D-89C7-99C9349CE8E9.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 13,
+   "titulo": "Esse é o antes → 1ª lavagem",
+   "partes": [
+    {
+     "nome": "D32F7491-DD9C-4C73-A95D-A2DD2D68C414.mp4"
+    },
+    {
+     "nome": "F3F5DA48-EA99-4E17-A62C-A2428E7BEFFA.mp4"
+    },
+    {
+     "nome": "F1148753-557F-4A45-9003-D21C31278020.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 14,
+   "titulo": "Sem condicionador → resultado",
+   "partes": [
+    {
+     "nome": "F92DAA42-7C06-4654-9A12-042CC61D8BA1.mp4"
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 15,
+   "titulo": "Nem condicionador → resultado",
+   "partes": [
+    {
+     "nome": "582718B8-FDDF-4218-83A3-9553A1926039.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "39D517F6-513A-4F56-86E4-ECE8995BB694.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 16,
+   "titulo": "5 minutos → 1ª lavagem",
+   "partes": [
+    {
+     "nome": "BAD4A6D6-4CFF-4856-95E6-C8C09371DF48.mp4"
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "4AE5DD3C-515D-4C2D-89C7-99C9349CE8E9.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 17,
+   "titulo": "Como usar → resultado",
+   "partes": [
+    {
+     "nome": "385CA838-6FEF-4D97-B811-0B6F67E3A89C.mp4"
+    },
+    {
+     "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
+     "de": 3.0,
+     "ate": 6.0
+    },
+    {
+     "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Testei em casa o shampoo que vai escurecendo os fios brancos aos poucos. Olha o antes e o depois de duas lavagens 👀\nNa minha experiência os brancos ficaram menos acesos. Resultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 18,
+   "titulo": "Resultado → 40 anos",
+   "partes": [
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "A25188DA-878D-4E50-B575-7D2ECBDADFF5.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 19,
+   "titulo": "Resultado → 40 anos (2)",
+   "partes": [
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "48CFBD39-6EF5-45DB-AFD7-B9FC80628989.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 20,
+   "titulo": "Resultado → marido",
+   "partes": [
+    {
+     "nome": "45C99954-915B-4D93-9B04-24DF8ADDBB96.mp4"
+    },
+    {
+     "nome": "B4290C50-3D28-45EB-8310-B2269E3D36E0.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 21,
+   "titulo": "Resultado → mega promoção",
+   "partes": [
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "E7E4C027-82B5-4AF1-8B9E-CEFD651D679C.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 22,
+   "titulo": "Resultado → não gosto de branco",
+   "partes": [
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "B2D09509-F196-4A73-896E-AFCE423E5805.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 23,
+   "titulo": "Sem condicionador",
+   "partes": [
+    {
+     "nome": "F92DAA42-7C06-4654-9A12-042CC61D8BA1.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 24,
+   "titulo": "Nem condicionador",
+   "partes": [
+    {
+     "nome": "582718B8-FDDF-4218-83A3-9553A1926039.mp4"
+    },
+    {
+     "nome": "FA355C27-0A10-4B52-8E59-9E89BE8337FE.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 25,
+   "titulo": "Sem condicionador (2)",
+   "partes": [
+    {
+     "nome": "F92DAA42-7C06-4654-9A12-042CC61D8BA1.mp4"
+    },
+    {
+     "nome": "B2C03B50-9B77-49D8-B23E-F559BDF49890.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 26,
+   "titulo": "Me sentindo velho",
+   "partes": [
+    {
+     "nome": "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4"
+    },
+    {
+     "nome": "FA355C27-0A10-4B52-8E59-9E89BE8337FE.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 27,
+   "titulo": "Totalmente branco",
+   "partes": [
+    {
+     "nome": "FBAA8ADD-BDBE-4F4C-B4C4-3C81038A636D.mp4"
+    },
+    {
+     "nome": "B2C03B50-9B77-49D8-B23E-F559BDF49890.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 28,
+   "titulo": "Já melhorou",
+   "partes": [
+    {
+     "nome": "49D6ECDF-D443-4EE8-828D-778EB7176B7D.mp4"
+    },
+    {
+     "nome": "4AE5DD3C-515D-4C2D-89C7-99C9349CE8E9.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 29,
+   "titulo": "Uma lavagem → 2ª (2)",
+   "partes": [
+    {
+     "nome": "39236D1E-43DD-4A37-ACBC-5536041A580B.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "73114CC1-1FF0-4AA7-BCB7-A122D4755001.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 30,
+   "titulo": "Se você tem cabelo branco",
+   "partes": [
+    {
+     "nome": "B550AB8D-467C-4DE9-8F34-E8D8DF5A7664.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 31,
+   "titulo": "Corre pra garantir",
+   "partes": [
+    {
+     "nome": "9D6DA1AE-7594-4EBF-B59E-F80C682C5A61.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "O shampoo que está me ajudando a reduzir os cabelos brancos. Kit com 2 unidades no carrinho 🛒\nResultados podem variar.\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 32,
+   "titulo": "Charmoso? → 2ª → promo",
+   "partes": [
+    {
+     "nome": "644F9851-C33E-4589-BDFD-283D6F93A3B5.mp4"
+    },
+    {
+     "nome": "9038CB97-0002-4477-8B5D-F548E0231B03.mp4"
+    },
+    {
+     "nome": "B550AB8D-467C-4DE9-8F34-E8D8DF5A7664.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 33,
+   "titulo": "Branco → 2ª → promo",
+   "partes": [
+    {
+     "nome": "FBAA8ADD-BDBE-4F4C-B4C4-3C81038A636D.mp4"
+    },
+    {
+     "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
+    },
+    {
+     "nome": "9D6DA1AE-7594-4EBF-B59E-F80C682C5A61.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 34,
+   "titulo": "Parei de usar → promo",
+   "partes": [
+    {
+     "nome": "EB6934BD-424D-4453-877A-936F0A019B1E.mp4"
+    },
+    {
+     "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
+    },
+    {
+     "nome": "A754E069-FFBC-461F-BC57-C7F327931958.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 35,
+   "titulo": "Nem condicionador → dupla",
+   "partes": [
+    {
+     "nome": "582718B8-FDDF-4218-83A3-9553A1926039.mp4"
+    },
+    {
+     "nome": "E24C38AE-883E-41DC-A509-7A56D92BCE5F.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Esse shampoo vai reduzindo os brancos aos poucos e ainda deixa o cabelo macio: parei até de usar condicionador.\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  },
+  {
+   "numero": 36,
+   "titulo": "Uma lavagem → promo",
+   "partes": [
+    {
+     "nome": "39236D1E-43DD-4A37-ACBC-5536041A580B.mp4"
+    },
+    {
+     "nome": "45C99954-915B-4D93-9B04-24DF8ADDBB96.mp4"
+    },
+    {
+     "nome": "D49AA9F6-2D4E-4B68-9028-83DD0874B1AE.mp4"
+    }
+   ],
+   "produto": "control-gx",
+   "descricao": "Primeiras lavagens com o shampoo redutor de brancos: olha como os fios brancos já estão menos acesos 👀\nResultados podem variar.\nKit com 2 unidades no carrinho 🛒\n#cabelobranco #grisalho #controlgx #shampoo #cuidadomasculino #tiktokshop #achadinhos",
+   "status": "fila"
+  }
+ ]
+}

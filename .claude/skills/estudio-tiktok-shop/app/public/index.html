@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estúdio TikTok Shop</title>
+  <link rel="icon" href="/img/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-in">
+      <div class="marca">
+        <img src="/img/icone.svg" alt="" class="marca-logo">
+        <div>
+          <div class="marca-nome">Estúdio TikTok Shop</div>
+          <div class="marca-sub" id="statusTopo">carregando…</div>
+        </div>
+      </div>
+      <nav class="abas" id="abas">
+        <button data-aba="painel">Painel</button>
+        <button data-aba="aprovar">Para aprovar<span class="cont" data-cont="aprovar" hidden></span></button>
+        <button data-aba="editar">Para editar<span class="cont" data-cont="editar" hidden></span></button>
+        <button data-aba="prontos">Prontos<span class="cont" data-cont="prontos" hidden></span></button>
+        <button data-aba="cortes">Cortes<span class="cont novo" data-cont="cortes" hidden></span></button>
+        <button data-aba="vendas">Vendas</button>
+        <button data-aba="produtos">Produtos</button>
+        <button data-aba="ajustes">Ajustes</button>
+      </nav>
+    </div>
+  </header>
+  <main id="tela"></main>
+  <div id="bandeja" class="bandeja" hidden></div>
+  <dialog id="modal"><div id="modalCorpo"></div></dialog>
+  <div class="toasts" id="toasts"></div>
+  <script type="module" src="/js/app.mjs"></script>
+</body>
+</html>

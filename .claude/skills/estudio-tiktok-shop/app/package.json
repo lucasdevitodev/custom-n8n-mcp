@@ -1,0 +1,9 @@
+{
+  "name": "estudio-tiktok-shop",
+  "version": "1.0.0",
+  "description": "Estúdio TikTok Shop: cortes do Drive, montagem sem alterar o vídeo, aprovação, vídeos prontos pra baixar e vendas.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs" }
+}
