@@ -17,9 +17,9 @@ Fale em português simples, frases curtas, sem jargão.
 
 ## Regras de ouro (aprendidas com a pessoa, não quebre)
 
-1. **Não altere o vídeo.** A montagem só junta os cortes dela. Sem filtro, sem correção de cor, sem redução de ruído, sem normalizar volume, sem cortar silêncio, sem zoom, sem mudar velocidade. A única exceção é um trecho de corte que ela (ou o ajuste pedido) mandar usar: `C27:3:6` = do segundo 3 ao 6.
+1. **Não altere o vídeo.** A montagem só junta os cortes dela. Sem filtro, sem correção de cor, sem redução de ruído, sem normalizar volume, sem cortar silêncio, sem zoom, sem mudar velocidade. A única exceção é um trecho de corte que ela (ou o ajuste pedido) mandar usar: `C27:4:5` = do segundo 4 ao 5.
 2. **Nenhum texto na tela.** Sem legenda queimada, sem título, sem aviso, sem emoji no vídeo. “Legenda” para ela é a **descrição do post** (texto + hashtags), que vai no campo de descrição do TikTok.
-3. **Os cortes dela mandam.** Não recorte por dentro de um corte por conta própria. Trecho sem fala longo (como a aplicação do produto) fica curto, de 2 a 3 s.
+3. **Os cortes dela mandam.** Não recorte por dentro de um corte por conta própria. Trecho sem fala longo (como a aplicação do produto) fica com **1 s** só (pedido dela). Ex.: aplicação do Control GX = `C27:4:5`.
 4. **Postagem é à mão.** Nada de agendar ou publicar por automação. O estúdio entrega o vídeo e a descrição para baixar.
 5. **Regras do TikTok Shop** (`referencias/regras-tiktok-shop.md`): sem promessa absoluta ou exagero (“100%”, “acaba com os brancos”, “garantido”), sem saúde/cura, sem mandar para fora do TikTok Shop, preço e promoção iguais à página no dia de postar, antes e depois com “Resultados podem variar” na descrição, urgência ou escassez só se for verdade. A pessoa confirmou que o produto realmente esgota e sai do carrinho: “esgota rápido” é permitido, avise só que precisa continuar verdade no dia de postar.
 6. **Repetição:** o TikTok pune vídeos repetidos. Não sugira dois vídeos com o mesmo começo **e** o mesmo fim. Varie gancho e fechamento.
@@ -43,10 +43,10 @@ Fale em português simples, frases curtas, sem jargão.
 1. `node ferramentas/estudio.mjs cortes --novos`: lista os cortes lidos que você ainda não analisou, com a fala, duração, chiado, silêncios e alertas automáticos.
 2. Para cada corte, decida a **função** (começo = gancho/dor; meio = antes, uso, explicação, benefício; resultado = depois; fim = chamada pro carrinho; completo = já é um vídeo sozinho; sem-fala = imagem sem voz) e grave:
    `node ferramentas/estudio.mjs corte C43 '{"funcao":"começo","produto":"control-gx","nota":"tomada repetida do C19","alertasClaude":[{"nivel":"medio","regra":"..."}]}'`
-   Na nota, registre o que importa para montar: tomada repetida, palavra cortada no fim, luz diferente, trecho bom de um corte sem fala (ex.: “use 3–6 s”).
+   Na nota, registre o que importa para montar: tomada repetida, palavra cortada no fim, luz diferente, trecho bom de um corte sem fala (ex.: “use 4–5 s”).
 3. Se quiser ver a imagem, tire quadros com ffmpeg do arquivo original (campo `arquivo` em `cortes`) numa pasta temporária. **Nunca** escreva nada na pasta do Drive.
 4. **Sugira combinações** (2 partes: gancho + fim; 3 partes: gancho + resultado + fim; transformação completa: gancho + antes + aplicação curta + resultado + fim; resultado como gancho + vídeo completo). Uma por vez:
-   `node ferramentas/estudio.mjs criar "C43 C27:3:6 C35 C41" '{"titulo":"...","porque":"gancho de dor + resultado da 2ª lavagem + chamada curta","produto":"control-gx","descricao":"..."}'`
+   `node ferramentas/estudio.mjs criar "C43 C27:4:5 C35 C41" '{"titulo":"...","porque":"gancho de dor + resultado da 2ª lavagem + chamada curta","produto":"control-gx","descricao":"..."}'`
    Elas entram como **Ideia** em “Para editar”, e a pessoa aprova na tela. Se ela já disse que aprova tudo, use `"status":"fila"`.
 5. Escreva a **descrição** de cada uma: 2 a 4 linhas, honesta, com “Resultados podem variar.” quando mostrar resultado, o que vem no kit, e 5 a 8 hashtags. Sem preço fixo (ele muda), sem “link na bio”.
 6. Diga em poucas linhas quantas ideias criou e o principal alerta, e abra `node ferramentas/abrir.mjs editar`.

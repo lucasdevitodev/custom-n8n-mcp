@@ -145,7 +145,7 @@
   "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4": {
    "funcao": "sem-fala",
    "produto": "control-gx",
-   "nota": "Sem fala (aplicando o produto). Use só 3 s: trecho 3–6 s, com as duas mãos espalhando a espuma."
+   "nota": "Sem fala (aplicando o produto). Use só 1 s: trecho 4–5 s, com as duas mãos espalhando a espuma."
   },
   "BAD4A6D6-4CFF-4856-95E6-C8C09371DF48.mp4": {
    "funcao": "meio",
@@ -233,8 +233,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
@@ -262,8 +262,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
@@ -291,8 +291,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "F3F5DA48-EA99-4E17-A62C-A2428E7BEFFA.mp4"
@@ -344,8 +344,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "8140E0D2-527E-4655-8E9C-F102DF80118E.mp4"
@@ -367,8 +367,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
@@ -393,8 +393,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "924746BC-C431-4DB6-A557-1C8F255979C6.mp4"
@@ -581,8 +581,8 @@
     },
     {
      "nome": "647F7420-3CD1-49A7-9E0A-5041EA5C5E71.mp4",
-     "de": 3.0,
-     "ate": 6.0
+     "de": 4,
+     "ate": 5
     },
     {
      "nome": "B0EB1286-E2F0-4644-8076-E5F96604A04A.mp4"
